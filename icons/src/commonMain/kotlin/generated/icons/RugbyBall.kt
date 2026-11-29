@@ -20,23 +20,15 @@ val Lucide.RugbyBall: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // m10 10 4 4 m-1 -7 4 4 m-1.66 -8.86 a15 15 0 0 0 -13.2 13.2 c-.36 2.94 0 4.92 .8 5.72 s2.78 1.16 5.72 .8 a15 15 0 0 0 13.2 -13.2 c.36 -2.94 0 -4.92 -.8 -5.72 s-2.78 -1.16 -5.72 -.8 M17 7 7 17 m0 -4 4 4
+            // M15.34 2.14 a15 15 0 0 0 -13.2 13.2 c-.36 2.94 0 4.92 .8 5.72 s2.78 1.16 5.72 .8 a15 15 0 0 0 13.2 -13.2 c.36 -2.94 0 -4.92 -.8 -5.72 s-2.78 -1.16 -5.72 -.8 M10 10 l4 4 m-1 -7 4 4 m0 -4 L7 17 m0 -4 4 4
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 10 10
-                moveTo(x = 10.0f, y = 10.0f)
-                // l 4 4
-                lineToRelative(dx = 4.0f, dy = 4.0f)
-                // m -1 -7
-                moveToRelative(dx = -1.0f, dy = -7.0f)
-                // l 4 4
-                lineToRelative(dx = 4.0f, dy = 4.0f)
-                // m -1.66 -8.86
-                moveToRelative(dx = -1.66f, dy = -8.86f)
+                // M 15.34 2.14
+                moveTo(x = 15.34f, y = 2.14f)
                 // a 15 15 0 0 0 -13.2 13.2
                 arcToRelative(
                     a = 15.0f,
@@ -89,8 +81,16 @@ val Lucide.RugbyBall: ImageVector
                     dx2 = -5.72f,
                     dy2 = -0.8f,
                 )
-                // M 17 7
-                moveTo(x = 17.0f, y = 7.0f)
+                // M 10 10
+                moveTo(x = 10.0f, y = 10.0f)
+                // l 4 4
+                lineToRelative(dx = 4.0f, dy = 4.0f)
+                // m -1 -7
+                moveToRelative(dx = -1.0f, dy = -7.0f)
+                // l 4 4
+                lineToRelative(dx = 4.0f, dy = 4.0f)
+                // m 0 -4
+                moveToRelative(dx = 0.0f, dy = -4.0f)
                 // L 7 17
                 lineTo(x = 7.0f, y = 17.0f)
                 // m 0 -4
