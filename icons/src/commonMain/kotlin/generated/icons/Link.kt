@@ -20,73 +20,69 @@ val Lucide.Link: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M10 13 a5 5 0 0 0 7.54 .54 l3 -3 a5 5 0 0 0 -7.07 -7.07 l-1.72 1.71
+            // m11 6 1.5 -1.5 a5 5 0 0 1 8.41 3.51 5 5 0 0 1 -1.41 3.49 L18 13 m-5 5 -1.5 1.5 a5 5 0 0 1 -8.41 -3.51 A5 5 0 0 1 4.5 12.5 L6 11 m3 4 6 -6
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 10 13
-                moveTo(x = 10.0f, y = 13.0f)
-                // a 5 5 0 0 0 7.54 0.54
+                // M 11 6
+                moveTo(x = 11.0f, y = 6.0f)
+                // l 1.5 -1.5
+                lineToRelative(dx = 1.5f, dy = -1.5f)
+                // a 5 5 0 0 1 8.41 3.51
                 arcToRelative(
                     a = 5.0f,
                     b = 5.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 7.54f,
-                    dy1 = 0.54f,
+                    isPositiveArc = true,
+                    dx1 = 8.41f,
+                    dy1 = 3.51f,
                 )
-                // l 3 -3
-                lineToRelative(dx = 3.0f, dy = -3.0f)
-                // a 5 5 0 0 0 -7.07 -7.07
+                // a 5 5 0 0 1 -1.41 3.49
                 arcToRelative(
                     a = 5.0f,
                     b = 5.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -7.07f,
-                    dy1 = -7.07f,
+                    isPositiveArc = true,
+                    dx1 = -1.41f,
+                    dy1 = 3.49f,
                 )
-                // l -1.72 1.71
-                lineToRelative(dx = -1.72f, dy = 1.71f)
-            }
-            // M14 11 a5 5 0 0 0 -7.54 -.54 l-3 3 a5 5 0 0 0 7.07 7.07 l1.71 -1.71
-            path(
-                stroke = SolidColor(Color(0xFF000000)),
-                strokeLineCap = StrokeCap.Round,
-                strokeLineJoin = StrokeJoin.Round,
-                strokeLineWidth = 2.0f,
-            ) {
-                // M 14 11
-                moveTo(x = 14.0f, y = 11.0f)
-                // a 5 5 0 0 0 -7.54 -0.54
+                // L 18 13
+                lineTo(x = 18.0f, y = 13.0f)
+                // m -5 5
+                moveToRelative(dx = -5.0f, dy = 5.0f)
+                // l -1.5 1.5
+                lineToRelative(dx = -1.5f, dy = 1.5f)
+                // a 5 5 0 0 1 -8.41 -3.51
                 arcToRelative(
                     a = 5.0f,
                     b = 5.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -7.54f,
-                    dy1 = -0.54f,
+                    isPositiveArc = true,
+                    dx1 = -8.41f,
+                    dy1 = -3.51f,
                 )
-                // l -3 3
-                lineToRelative(dx = -3.0f, dy = 3.0f)
-                // a 5 5 0 0 0 7.07 7.07
-                arcToRelative(
-                    a = 5.0f,
-                    b = 5.0f,
+                // A 5 5 0 0 1 4.5 12.5
+                arcTo(
+                    horizontalEllipseRadius = 5.0f,
+                    verticalEllipseRadius = 5.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 7.07f,
-                    dy1 = 7.07f,
+                    isPositiveArc = true,
+                    x1 = 4.5f,
+                    y1 = 12.5f,
                 )
-                // l 1.71 -1.71
-                lineToRelative(dx = 1.71f, dy = -1.71f)
+                // L 6 11
+                lineTo(x = 6.0f, y = 11.0f)
+                // m 3 4
+                moveToRelative(dx = 3.0f, dy = 4.0f)
+                // l 6 -6
+                lineToRelative(dx = 6.0f, dy = -6.0f)
             }
         }.build().also { _link = it }
     }
