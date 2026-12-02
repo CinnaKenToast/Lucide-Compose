@@ -8,13 +8,13 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.unit.dp
 
-val Lucide.Unlink2: ImageVector
+val Lucide.LinkHorizontalBroken: ImageVector
     get() {
-        val current = _unlink2
+        val current = _linkHorizontalBroken
         if (current != null) return current
 
         return ImageVector.Builder(
-            name = "com.shipsco.lucide_compose.Lucide.Unlink2",
+            name = "com.shipsco.lucide_compose.Lucide.LinkHorizontalBroken",
             defaultWidth = 24.0.dp,
             defaultHeight = 24.0.dp,
             viewportWidth = 24.0f,
@@ -60,8 +60,8 @@ val Lucide.Unlink2: ImageVector
                 // h 2
                 horizontalLineToRelative(dx = 2.0f)
             }
-        }.build().also { _unlink2 = it }
+        }.build().also { _linkHorizontalBroken = it }
     }
 
 @Suppress("ObjectPropertyName")
-private var _unlink2: ImageVector? = null
+private var _linkHorizontalBroken: ImageVector? = null

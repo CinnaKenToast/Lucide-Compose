@@ -77,25 +77,25 @@ val Lucide.AppWindow: ImageVector
                 )
                 close()
             }
-            // M10 4 v4 M2 8 h20 M6 4 v4
+            // M14 4 v4 m4 -4 v4 M2 8 h20
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 10 4
-                moveTo(x = 10.0f, y = 4.0f)
+                // M 14 4
+                moveTo(x = 14.0f, y = 4.0f)
+                // v 4
+                verticalLineToRelative(dy = 4.0f)
+                // m 4 -4
+                moveToRelative(dx = 4.0f, dy = -4.0f)
                 // v 4
                 verticalLineToRelative(dy = 4.0f)
                 // M 2 8
                 moveTo(x = 2.0f, y = 8.0f)
                 // h 20
                 horizontalLineToRelative(dx = 20.0f)
-                // M 6 4
-                moveTo(x = 6.0f, y = 4.0f)
-                // v 4
-                verticalLineToRelative(dy = 4.0f)
             }
         }.build().also { _appWindow = it }
     }
