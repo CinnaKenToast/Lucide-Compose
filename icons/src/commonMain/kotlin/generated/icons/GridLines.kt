@@ -8,39 +8,44 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.unit.dp
 
-val Lucide.Navigation2: ImageVector
+val Lucide.GridLines: ImageVector
     get() {
-        val current = _navigation2
+        val current = _gridLines
         if (current != null) return current
 
         return ImageVector.Builder(
-            name = "com.shipsco.lucide_compose.Lucide.Navigation2",
+            name = "com.shipsco.lucide_compose.Lucide.GridLines",
             defaultWidth = 24.0.dp,
             defaultHeight = 24.0.dp,
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // <polygon points="12.0 2.0 19.0 21.0 12.0 17.0 5.0 21.0 12.0 2.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
+            // M3 9 h18 M3 15 h18 M9 3 v18 m6 -18 v18
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 12 2
-                moveTo(x = 12.0f, y = 2.0f)
-                // L 19 21
-                lineTo(x = 19.0f, y = 21.0f)
-                // L 12 17
-                lineTo(x = 12.0f, y = 17.0f)
-                // L 5 21
-                lineTo(x = 5.0f, y = 21.0f)
-                // L 12 2z
-                lineTo(x = 12.0f, y = 2.0f)
-                close()
+                // M 3 9
+                moveTo(x = 3.0f, y = 9.0f)
+                // h 18
+                horizontalLineToRelative(dx = 18.0f)
+                // M 3 15
+                moveTo(x = 3.0f, y = 15.0f)
+                // h 18
+                horizontalLineToRelative(dx = 18.0f)
+                // M 9 3
+                moveTo(x = 9.0f, y = 3.0f)
+                // v 18
+                verticalLineToRelative(dy = 18.0f)
+                // m 6 -18
+                moveToRelative(dx = 6.0f, dy = -18.0f)
+                // v 18
+                verticalLineToRelative(dy = 18.0f)
             }
-        }.build().also { _navigation2 = it }
+        }.build().also { _gridLines = it }
     }
 
 @Suppress("ObjectPropertyName")
-private var _navigation2: ImageVector? = null
+private var _gridLines: ImageVector? = null

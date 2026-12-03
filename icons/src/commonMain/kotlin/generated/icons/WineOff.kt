@@ -20,7 +20,7 @@ val Lucide.WineOff: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M8 22 h8 M7 10 h3 m7 0 h-1.34 M12 15 v7 M7.3 7.3 A12 12 0 0 0 7 10 a5 5 0 0 0 7.4 4.4 M8.63 2.97 9 2 h6 c1.5 4 2 6 2 8 q0 .6 -.14 1.2
+            // M8 22 h8 M7 10 h3 m7 0 h-1.34 M12 15 v7 M7.3 7.3 A12 12 0 0 0 7 10 a5 5 0 0 0 7.4 4.4 M8.63 2.97 9 2 h6 c1.5 4 2 6 2 8 q0 .61 -.14 1.2
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -80,10 +80,10 @@ val Lucide.WineOff: ImageVector
                     dx3 = 2.0f,
                     dy3 = 8.0f,
                 )
-                // q 0 0.6 -0.14 1.2
+                // q 0 0.61 -0.14 1.2
                 quadToRelative(
                     dx1 = 0.0f,
-                    dy1 = 0.6f,
+                    dy1 = 0.61f,
                     dx2 = -0.14f,
                     dy2 = 1.2f,
                 )

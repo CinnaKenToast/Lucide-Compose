@@ -20,66 +20,66 @@ val Lucide.Send: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M14.54 21.69 a.5 .5 0 0 0 .93 -.03 l6.5 -19 a.5 .5 0 0 0 -.63 -.63 l-19 6.5 A.5 .5 0 0 0 2.3 9.46 l7.93 3.18 a2 2 0 0 1 1.12 1.11z m7.31 -19.54 L10.91 13.09
+            // M10.03 15.76 a3 3 0 0 0 -1.8 -1.8 l-5.71 -2.08 a1 1 0 0 1 .1 -1.8 l17 -7 a1 1 0 0 1 1.3 1.3 l-7 17 a1 1 0 0 1 -1.86 -.04z M20.7 3.3 9.34 14.66
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 14.54 21.69
-                moveTo(x = 14.54f, y = 21.69f)
-                // a 0.5 0.5 0 0 0 0.93 -0.03
+                // M 10.03 15.76
+                moveTo(x = 10.03f, y = 15.76f)
+                // a 3 3 0 0 0 -1.8 -1.8
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
+                    a = 3.0f,
+                    b = 3.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
-                    dx1 = 0.93f,
-                    dy1 = -0.03f,
+                    dx1 = -1.8f,
+                    dy1 = -1.8f,
                 )
-                // l 6.5 -19
-                lineToRelative(dx = 6.5f, dy = -19.0f)
-                // a 0.5 0.5 0 0 0 -0.63 -0.63
+                // l -5.71 -2.08
+                lineToRelative(dx = -5.71f, dy = -2.08f)
+                // a 1 1 0 0 1 0.1 -1.8
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -0.63f,
-                    dy1 = -0.63f,
-                )
-                // l -19 6.5
-                lineToRelative(dx = -19.0f, dy = 6.5f)
-                // A 0.5 0.5 0 0 0 2.3 9.46
-                arcTo(
-                    horizontalEllipseRadius = 0.5f,
-                    verticalEllipseRadius = 0.5f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    x1 = 2.3f,
-                    y1 = 9.46f,
-                )
-                // l 7.93 3.18
-                lineToRelative(dx = 7.93f, dy = 3.18f)
-                // a 2 2 0 0 1 1.12 1.11z
-                arcToRelative(
-                    a = 2.0f,
-                    b = 2.0f,
+                    a = 1.0f,
+                    b = 1.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = true,
-                    dx1 = 1.12f,
-                    dy1 = 1.11f,
+                    dx1 = 0.1f,
+                    dy1 = -1.8f,
+                )
+                // l 17 -7
+                lineToRelative(dx = 17.0f, dy = -7.0f)
+                // a 1 1 0 0 1 1.3 1.3
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = 1.3f,
+                    dy1 = 1.3f,
+                )
+                // l -7 17
+                lineToRelative(dx = -7.0f, dy = 17.0f)
+                // a 1 1 0 0 1 -1.86 -0.04z
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = -1.86f,
+                    dy1 = -0.04f,
                 )
                 close()
-                // m 7.31 -19.54
-                moveToRelative(dx = 7.31f, dy = -19.54f)
-                // L 10.91 13.09
-                lineTo(x = 10.91f, y = 13.09f)
+                // M 20.7 3.3
+                moveTo(x = 20.7f, y = 3.3f)
+                // L 9.34 14.66
+                lineTo(x = 9.34f, y = 14.66f)
             }
         }.build().also { _send = it }
     }

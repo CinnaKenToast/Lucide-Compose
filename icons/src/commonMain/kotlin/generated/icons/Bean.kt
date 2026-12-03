@@ -20,7 +20,7 @@ val Lucide.Bean: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M10.16 6.6 A5 5 0 0 1 9 9 a5 5 0 0 1 -2.4 1.17 A6 6 0 0 0 8 22 14 14 0 0 0 22 8 a6 6 0 0 0 -11.83 -1.4
+            // M10.16 6.6 C9.97 7.48 9.65 8.36 9 9 s-1.52 .95 -2.4 1.17 A6 6 0 0 0 8 22 14 14 0 0 0 22 8 a6 6 0 0 0 -11.83 -1.4
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -29,25 +29,21 @@ val Lucide.Bean: ImageVector
             ) {
                 // M 10.16 6.6
                 moveTo(x = 10.16f, y = 6.6f)
-                // A 5 5 0 0 1 9 9
-                arcTo(
-                    horizontalEllipseRadius = 5.0f,
-                    verticalEllipseRadius = 5.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    x1 = 9.0f,
-                    y1 = 9.0f,
+                // C 9.97 7.48 9.65 8.36 9 9
+                curveTo(
+                    x1 = 9.97f,
+                    y1 = 7.48f,
+                    x2 = 9.65f,
+                    y2 = 8.36f,
+                    x3 = 9.0f,
+                    y3 = 9.0f,
                 )
-                // a 5 5 0 0 1 -2.4 1.17
-                arcToRelative(
-                    a = 5.0f,
-                    b = 5.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = -2.4f,
-                    dy1 = 1.17f,
+                // s -1.52 0.95 -2.4 1.17
+                reflectiveCurveToRelative(
+                    dx1 = -1.52f,
+                    dy1 = 0.95f,
+                    dx2 = -2.4f,
+                    dy2 = 1.17f,
                 )
                 // A 6 6 0 0 0 8 22
                 arcTo(

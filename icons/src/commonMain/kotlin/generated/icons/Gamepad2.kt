@@ -68,7 +68,7 @@ val Lucide.Gamepad2: ImageVector
                 // L 18.01 10
                 lineTo(x = 18.01f, y = 10.0f)
             }
-            // M17.32 5 H6.68 A4 4 0 0 0 2.7 8.59 q0 .07 -.02 .15 A108 108 0 0 0 2 16 a3 3 0 0 0 3 3 c1 0 1.5 -.5 2 -1 l1.41 -1.41 A2 2 0 0 1 9.83 16 h4.34 a2 2 0 0 1 1.42 .59 L17 18 c.5 .5 1 1 2 1 a3 3 0 0 0 3 -3 c0 -1.54 -.6 -6.58 -.68 -7.26 L21.3 8.6 A4 4 0 0 0 17.32 5
+            // M17.32 5 H6.68 A4 4 0 0 0 2.7 8.59 L2.68 8.74 A108 108 0 0 0 2 16 a3 3 0 0 0 3 3 c1 0 1.5 -.5 2 -1 l1.41 -1.41 A2 2 0 0 1 9.83 16 h4.34 a2 2 0 0 1 1.42 .59 L17 18 c.5 .5 1 1 2 1 a3 3 0 0 0 3 -3 c0 -1.54 -.6 -6.58 -.68 -7.26 L21.3 8.6 A4 4 0 0 0 17.32 5
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -89,13 +89,8 @@ val Lucide.Gamepad2: ImageVector
                     x1 = 2.7f,
                     y1 = 8.59f,
                 )
-                // q 0 0.07 -0.02 0.15
-                quadToRelative(
-                    dx1 = 0.0f,
-                    dy1 = 0.07f,
-                    dx2 = -0.02f,
-                    dy2 = 0.15f,
-                )
+                // L 2.68 8.74
+                lineTo(x = 2.68f, y = 8.74f)
                 // A 108 108 0 0 0 2 16
                 arcTo(
                     horizontalEllipseRadius = 108.0f,

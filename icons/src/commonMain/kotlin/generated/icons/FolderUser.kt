@@ -20,7 +20,7 @@ val Lucide.FolderUser: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M10.25 20 H4 a2 2 0 0 1 -2 -2 V5 a2 2 0 0 1 2 -2 h3.9 a2 2 0 0 1 1.69 .9 l.81 1.2 A2 2 0 0 0 12.07 6 H20 a2 2 0 0 1 2 2 v1.26 M22 22 a4 4 0 0 0 -8 0
+            // M10.25 20 H4 a2 2 0 0 1 -2 -2 V5 a2 2 0 0 1 2 -2 h3.9 a2 2 0 0 1 1.69 .9 l.81 1.2 A2 2 0 0 0 12.07 6 H20 a2 2 0 0 1 2 2 v1.25 M22 22 a4 4 0 0 0 -8 0
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -89,8 +89,8 @@ val Lucide.FolderUser: ImageVector
                     dx1 = 2.0f,
                     dy1 = 2.0f,
                 )
-                // v 1.26
-                verticalLineToRelative(dy = 1.26f)
+                // v 1.25
+                verticalLineToRelative(dy = 1.25f)
                 // M 22 22
                 moveTo(x = 22.0f, y = 22.0f)
                 // a 4 4 0 0 0 -8 0

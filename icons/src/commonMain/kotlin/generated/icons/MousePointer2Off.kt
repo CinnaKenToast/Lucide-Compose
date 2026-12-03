@@ -20,73 +20,73 @@ val Lucide.MousePointer2Off: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // m15.55 8.45 5.14 2.09 a.5 .5 0 0 1 -.06 .94 l-6.13 1.58 a2 2 0 0 0 -1.44 1.44 l-1.58 6.12 a.5 .5 0 0 1 -.94 .07 l-2.09 -5.14 M22 2 2 22 m4.82 -10.47 L4.04 4.69 a.5 .5 0 0 1 .65 -.65 l6.84 2.78
+            // M12.1 6.25 4.38 3.07 a1 1 0 0 0 -1.3 1.31 l3.17 7.71 M22 2 2 22 m5.9 -5.9 2.17 5.28 a1 1 0 0 0 1.87 -.04 l2.03 -5.58 a3 3 0 0 1 1.8 -1.8 l5.71 -2.08 a1 1 0 0 0 -.1 -1.8 L16.1 7.9
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 15.55 8.45
-                moveTo(x = 15.55f, y = 8.45f)
-                // l 5.14 2.09
-                lineToRelative(dx = 5.14f, dy = 2.09f)
-                // a 0.5 0.5 0 0 1 -0.06 0.94
+                // M 12.1 6.25
+                moveTo(x = 12.1f, y = 6.25f)
+                // L 4.38 3.07
+                lineTo(x = 4.38f, y = 3.07f)
+                // a 1 1 0 0 0 -1.3 1.31
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = -0.06f,
-                    dy1 = 0.94f,
-                )
-                // l -6.13 1.58
-                lineToRelative(dx = -6.13f, dy = 1.58f)
-                // a 2 2 0 0 0 -1.44 1.44
-                arcToRelative(
-                    a = 2.0f,
-                    b = 2.0f,
+                    a = 1.0f,
+                    b = 1.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
-                    dx1 = -1.44f,
-                    dy1 = 1.44f,
+                    dx1 = -1.3f,
+                    dy1 = 1.31f,
                 )
-                // l -1.58 6.12
-                lineToRelative(dx = -1.58f, dy = 6.12f)
-                // a 0.5 0.5 0 0 1 -0.94 0.07
-                arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = -0.94f,
-                    dy1 = 0.07f,
-                )
-                // l -2.09 -5.14
-                lineToRelative(dx = -2.09f, dy = -5.14f)
+                // l 3.17 7.71
+                lineToRelative(dx = 3.17f, dy = 7.71f)
                 // M 22 2
                 moveTo(x = 22.0f, y = 2.0f)
                 // L 2 22
                 lineTo(x = 2.0f, y = 22.0f)
-                // m 4.82 -10.47
-                moveToRelative(dx = 4.82f, dy = -10.47f)
-                // L 4.04 4.69
-                lineTo(x = 4.04f, y = 4.69f)
-                // a 0.5 0.5 0 0 1 0.65 -0.65
+                // m 5.9 -5.9
+                moveToRelative(dx = 5.9f, dy = -5.9f)
+                // l 2.17 5.28
+                lineToRelative(dx = 2.17f, dy = 5.28f)
+                // a 1 1 0 0 0 1.87 -0.04
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = 1.87f,
+                    dy1 = -0.04f,
+                )
+                // l 2.03 -5.58
+                lineToRelative(dx = 2.03f, dy = -5.58f)
+                // a 3 3 0 0 1 1.8 -1.8
+                arcToRelative(
+                    a = 3.0f,
+                    b = 3.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = true,
-                    dx1 = 0.65f,
-                    dy1 = -0.65f,
+                    dx1 = 1.8f,
+                    dy1 = -1.8f,
                 )
-                // l 6.84 2.78
-                lineToRelative(dx = 6.84f, dy = 2.78f)
+                // l 5.71 -2.08
+                lineToRelative(dx = 5.71f, dy = -2.08f)
+                // a 1 1 0 0 0 -0.1 -1.8
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = -0.1f,
+                    dy1 = -1.8f,
+                )
+                // L 16.1 7.9
+                lineTo(x = 16.1f, y = 7.9f)
             }
         }.build().also { _mousePointer2Off = it }
     }
