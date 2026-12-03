@@ -20,7 +20,7 @@ val Lucide.FolderUsers: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M5.25 20 H4 a2 2 0 0 1 -2 -2 V5 a2 2 0 0 1 2 -2 h3.9 a2 2 0 0 1 1.69 .9 l.81 1.2 A2 2 0 0 0 12.07 6 H20 a2 2 0 0 1 2 2 v1.26
+            // M5.25 20 H4 a2 2 0 0 1 -2 -2 V5 a2 2 0 0 1 2 -2 h3.9 a2 2 0 0 1 1.69 .9 l.81 1.2 A2 2 0 0 0 12.07 6 H20 a2 2 0 0 1 2 2 v1.25
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -89,8 +89,8 @@ val Lucide.FolderUsers: ImageVector
                     dx1 = 2.0f,
                     dy1 = 2.0f,
                 )
-                // v 1.26
-                verticalLineToRelative(dy = 1.26f)
+                // v 1.25
+                verticalLineToRelative(dy = 1.25f)
             }
             // <circle cx="13.0" cy="15.0" radius="3.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
             path(

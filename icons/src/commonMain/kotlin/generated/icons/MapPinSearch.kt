@@ -20,7 +20,7 @@ val Lucide.MapPinSearch: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M12.25 21.97 a1 1 0 0 1 -.85 -.17 C9.54 20.2 4 15 4 10 a8 8 0 0 1 16 0 7 7 0 0 1 -.11 1.26 M22 22 l-1.88 -1.88
+            // M12.25 21.97 a1 1 0 0 1 -.85 -.17 C9.54 20.2 4 15 4 10 a8 8 0 0 1 16 0 q0 .63 -.11 1.26 M22 22 l-1.88 -1.88
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -58,15 +58,12 @@ val Lucide.MapPinSearch: ImageVector
                     dx1 = 16.0f,
                     dy1 = 0.0f,
                 )
-                // a 7 7 0 0 1 -0.11 1.26
-                arcToRelative(
-                    a = 7.0f,
-                    b = 7.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = -0.11f,
-                    dy1 = 1.26f,
+                // q 0 0.63 -0.11 1.26
+                quadToRelative(
+                    dx1 = 0.0f,
+                    dy1 = 0.63f,
+                    dx2 = -0.11f,
+                    dy2 = 1.26f,
                 )
                 // M 22 22
                 moveTo(x = 22.0f, y = 22.0f)

@@ -20,41 +20,73 @@ val Lucide.NavigationOff: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M8.43 8.43 3 11 l8 2 2 8 2.57 -5.43 m1.82 -3.84 L22 2 l-9.73 4.61
+            // m11.9 6.25 7.72 -3.18 a1 1 0 0 1 1.3 1.31 l-3.17 7.71 M16.1 16.1 l-2.17 5.28 a1 1 0 0 1 -1.87 -.04 l-2.03 -5.58 a3 3 0 0 0 -1.8 -1.8 l-5.71 -2.08 a1 1 0 0 1 .1 -1.8 L7.9 7.9 M2 2 l20 20
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 8.43 8.43
-                moveTo(x = 8.43f, y = 8.43f)
-                // L 3 11
-                lineTo(x = 3.0f, y = 11.0f)
-                // l 8 2
-                lineToRelative(dx = 8.0f, dy = 2.0f)
-                // l 2 8
-                lineToRelative(dx = 2.0f, dy = 8.0f)
-                // l 2.57 -5.43
-                lineToRelative(dx = 2.57f, dy = -5.43f)
-                // m 1.82 -3.84
-                moveToRelative(dx = 1.82f, dy = -3.84f)
-                // L 22 2
-                lineTo(x = 22.0f, y = 2.0f)
-                // l -9.73 4.61
-                lineToRelative(dx = -9.73f, dy = 4.61f)
-            }
-            // <line x1="2.0" y1="2.0" x2="22.0" y2="22.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
-            path(
-                stroke = SolidColor(Color(0xFF000000)),
-                strokeLineCap = StrokeCap.Round,
-                strokeLineJoin = StrokeJoin.Round,
-                strokeLineWidth = 2.0f,
-            ) {
+                // M 11.9 6.25
+                moveTo(x = 11.9f, y = 6.25f)
+                // l 7.72 -3.18
+                lineToRelative(dx = 7.72f, dy = -3.18f)
+                // a 1 1 0 0 1 1.3 1.31
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = 1.3f,
+                    dy1 = 1.31f,
+                )
+                // l -3.17 7.71
+                lineToRelative(dx = -3.17f, dy = 7.71f)
+                // M 16.1 16.1
+                moveTo(x = 16.1f, y = 16.1f)
+                // l -2.17 5.28
+                lineToRelative(dx = -2.17f, dy = 5.28f)
+                // a 1 1 0 0 1 -1.87 -0.04
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = -1.87f,
+                    dy1 = -0.04f,
+                )
+                // l -2.03 -5.58
+                lineToRelative(dx = -2.03f, dy = -5.58f)
+                // a 3 3 0 0 0 -1.8 -1.8
+                arcToRelative(
+                    a = 3.0f,
+                    b = 3.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = -1.8f,
+                    dy1 = -1.8f,
+                )
+                // l -5.71 -2.08
+                lineToRelative(dx = -5.71f, dy = -2.08f)
+                // a 1 1 0 0 1 0.1 -1.8
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = 0.1f,
+                    dy1 = -1.8f,
+                )
+                // L 7.9 7.9
+                lineTo(x = 7.9f, y = 7.9f)
                 // M 2 2
                 moveTo(x = 2.0f, y = 2.0f)
-                // L 22 22
-                lineTo(x = 22.0f, y = 22.0f)
+                // l 20 20
+                lineToRelative(dx = 20.0f, dy = 20.0f)
             }
         }.build().also { _navigationOff = it }
     }

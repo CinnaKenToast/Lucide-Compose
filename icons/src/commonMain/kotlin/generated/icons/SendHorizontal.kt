@@ -20,66 +20,66 @@ val Lucide.SendHorizontal: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M3.71 3.05 a.5 .5 0 0 0 -.68 .63 l2.84 7.62 a2 2 0 0 1 0 1.4 l-2.84 7.63 a.5 .5 0 0 0 .68 .62 l18 -8.5 a.5 .5 0 0 0 0 -.9z M6 12 h16
+            // M22 12 H6 M3.1 5.43 a1 1 0 0 1 1.28 -1.35 l17 7 a1 1 0 0 1 0 1.84 l-17 7 a1 1 0 0 1 -1.28 -1.35 l2.5 -5.28 a3 3 0 0 0 0 -2.58z
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 3.71 3.05
-                moveTo(x = 3.71f, y = 3.05f)
-                // a 0.5 0.5 0 0 0 -0.68 0.63
+                // M 22 12
+                moveTo(x = 22.0f, y = 12.0f)
+                // H 6
+                horizontalLineTo(x = 6.0f)
+                // M 3.1 5.43
+                moveTo(x = 3.1f, y = 5.43f)
+                // a 1 1 0 0 1 1.28 -1.35
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
+                    a = 1.0f,
+                    b = 1.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -0.68f,
-                    dy1 = 0.63f,
+                    isPositiveArc = true,
+                    dx1 = 1.28f,
+                    dy1 = -1.35f,
                 )
-                // l 2.84 7.62
-                lineToRelative(dx = 2.84f, dy = 7.62f)
-                // a 2 2 0 0 1 0 1.4
+                // l 17 7
+                lineToRelative(dx = 17.0f, dy = 7.0f)
+                // a 1 1 0 0 1 0 1.84
                 arcToRelative(
-                    a = 2.0f,
-                    b = 2.0f,
+                    a = 1.0f,
+                    b = 1.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = true,
                     dx1 = 0.0f,
-                    dy1 = 1.4f,
+                    dy1 = 1.84f,
                 )
-                // l -2.84 7.63
-                lineToRelative(dx = -2.84f, dy = 7.63f)
-                // a 0.5 0.5 0 0 0 0.68 0.62
+                // l -17 7
+                lineToRelative(dx = -17.0f, dy = 7.0f)
+                // a 1 1 0 0 1 -1.28 -1.35
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
+                    a = 1.0f,
+                    b = 1.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 0.68f,
-                    dy1 = 0.62f,
+                    isPositiveArc = true,
+                    dx1 = -1.28f,
+                    dy1 = -1.35f,
                 )
-                // l 18 -8.5
-                lineToRelative(dx = 18.0f, dy = -8.5f)
-                // a 0.5 0.5 0 0 0 0 -0.9z
+                // l 2.5 -5.28
+                lineToRelative(dx = 2.5f, dy = -5.28f)
+                // a 3 3 0 0 0 0 -2.58z
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
+                    a = 3.0f,
+                    b = 3.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
                     dx1 = 0.0f,
-                    dy1 = -0.9f,
+                    dy1 = -2.58f,
                 )
                 close()
-                // M 6 12
-                moveTo(x = 6.0f, y = 12.0f)
-                // h 16
-                horizontalLineToRelative(dx = 16.0f)
             }
         }.build().also { _sendHorizontal = it }
     }

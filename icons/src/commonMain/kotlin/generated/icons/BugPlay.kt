@@ -20,100 +20,67 @@ val Lucide.BugPlay: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M10 19.66 A6 6 0 0 1 6 14 v-3 a4 4 0 0 1 4 -4 h4 a4 4 0 0 1 4 3.97
+            // M14.12 3.88 16 2 m2 9.2 V11 a4 4 0 0 0 -4 -4 h-4 a4 4 0 0 0 -4 4 v3 a6 6 0 0 0 6 6 v-9
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 10 19.66
-                moveTo(x = 10.0f, y = 19.66f)
-                // A 6 6 0 0 1 6 14
-                arcTo(
-                    horizontalEllipseRadius = 6.0f,
-                    verticalEllipseRadius = 6.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    x1 = 6.0f,
-                    y1 = 14.0f,
-                )
-                // v -3
-                verticalLineToRelative(dy = -3.0f)
-                // a 4 4 0 0 1 4 -4
-                arcToRelative(
-                    a = 4.0f,
-                    b = 4.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = 4.0f,
-                    dy1 = -4.0f,
-                )
-                // h 4
-                horizontalLineToRelative(dx = 4.0f)
-                // a 4 4 0 0 1 4 3.97
-                arcToRelative(
-                    a = 4.0f,
-                    b = 4.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = 4.0f,
-                    dy1 = 3.97f,
-                )
-            }
-            // M14 15 a1 1 0 0 1 1.52 -.86 l5 3 a1 1 0 0 1 0 1.72 l-5 3 A1 1 0 0 1 14 21z m.12 -11.12 L16 2 m5 3 a4 4 0 0 1 -3.55 3.97 M3 21 a4 4 0 0 1 3.81 -4 M3 5 a4 4 0 0 0 3.55 3.97 M6 13 H2 M8 2 l1.88 1.88 M9 7.13 V6 a3 3 0 1 1 6 0 v1.13
-            path(
-                stroke = SolidColor(Color(0xFF000000)),
-                strokeLineCap = StrokeCap.Round,
-                strokeLineJoin = StrokeJoin.Round,
-                strokeLineWidth = 2.0f,
-            ) {
-                // M 14 15
-                moveTo(x = 14.0f, y = 15.0f)
-                // a 1 1 0 0 1 1.52 -0.86
-                arcToRelative(
-                    a = 1.0f,
-                    b = 1.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = 1.52f,
-                    dy1 = -0.86f,
-                )
-                // l 5 3
-                lineToRelative(dx = 5.0f, dy = 3.0f)
-                // a 1 1 0 0 1 0 1.72
-                arcToRelative(
-                    a = 1.0f,
-                    b = 1.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    dx1 = 0.0f,
-                    dy1 = 1.72f,
-                )
-                // l -5 3
-                lineToRelative(dx = -5.0f, dy = 3.0f)
-                // A 1 1 0 0 1 14 21z
-                arcTo(
-                    horizontalEllipseRadius = 1.0f,
-                    verticalEllipseRadius = 1.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = true,
-                    x1 = 14.0f,
-                    y1 = 21.0f,
-                )
-                close()
-                // m 0.12 -11.12
-                moveToRelative(dx = 0.12f, dy = -11.12f)
+                // M 14.12 3.88
+                moveTo(x = 14.12f, y = 3.88f)
                 // L 16 2
                 lineTo(x = 16.0f, y = 2.0f)
-                // m 5 3
-                moveToRelative(dx = 5.0f, dy = 3.0f)
+                // m 2 9.2
+                moveToRelative(dx = 2.0f, dy = 9.2f)
+                // V 11
+                verticalLineTo(y = 11.0f)
+                // a 4 4 0 0 0 -4 -4
+                arcToRelative(
+                    a = 4.0f,
+                    b = 4.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = -4.0f,
+                    dy1 = -4.0f,
+                )
+                // h -4
+                horizontalLineToRelative(dx = -4.0f)
+                // a 4 4 0 0 0 -4 4
+                arcToRelative(
+                    a = 4.0f,
+                    b = 4.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = -4.0f,
+                    dy1 = 4.0f,
+                )
+                // v 3
+                verticalLineToRelative(dy = 3.0f)
+                // a 6 6 0 0 0 6 6
+                arcToRelative(
+                    a = 6.0f,
+                    b = 6.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = 6.0f,
+                    dy1 = 6.0f,
+                )
+                // v -9
+                verticalLineToRelative(dy = -9.0f)
+            }
+            // M21 5 a4 4 0 0 1 -3.55 3.97 m3.58 8.47 a.65 .65 0 0 1 0 1.12 l-4.06 2.35 A.65 .65 0 0 1 16 20.35 v-4.7 a.65 .65 0 0 1 .97 -.56z M3 21 a4 4 0 0 1 3.81 -4 M3 5 a4 4 0 0 0 3.55 3.97 M6 13 H2 M8 2 l1.88 1.88 M9 7.13 V6 a3 3 0 0 1 6 0 v1.13
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+                strokeLineWidth = 2.0f,
+            ) {
+                // M 21 5
+                moveTo(x = 21.0f, y = 5.0f)
                 // a 4 4 0 0 1 -3.55 3.97
                 arcToRelative(
                     a = 4.0f,
@@ -124,6 +91,43 @@ val Lucide.BugPlay: ImageVector
                     dx1 = -3.55f,
                     dy1 = 3.97f,
                 )
+                // m 3.58 8.47
+                moveToRelative(dx = 3.58f, dy = 8.47f)
+                // a 0.65 0.65 0 0 1 0 1.12
+                arcToRelative(
+                    a = 0.65f,
+                    b = 0.65f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = 0.0f,
+                    dy1 = 1.12f,
+                )
+                // l -4.06 2.35
+                lineToRelative(dx = -4.06f, dy = 2.35f)
+                // A 0.65 0.65 0 0 1 16 20.35
+                arcTo(
+                    horizontalEllipseRadius = 0.65f,
+                    verticalEllipseRadius = 0.65f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    x1 = 16.0f,
+                    y1 = 20.35f,
+                )
+                // v -4.7
+                verticalLineToRelative(dy = -4.7f)
+                // a 0.65 0.65 0 0 1 0.97 -0.56z
+                arcToRelative(
+                    a = 0.65f,
+                    b = 0.65f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    dx1 = 0.97f,
+                    dy1 = -0.56f,
+                )
+                close()
                 // M 3 21
                 moveTo(x = 3.0f, y = 21.0f)
                 // a 4 4 0 0 1 3.81 -4
@@ -160,12 +164,12 @@ val Lucide.BugPlay: ImageVector
                 moveTo(x = 9.0f, y = 7.13f)
                 // V 6
                 verticalLineTo(y = 6.0f)
-                // a 3 3 0 1 1 6 0
+                // a 3 3 0 0 1 6 0
                 arcToRelative(
                     a = 3.0f,
                     b = 3.0f,
                     theta = 0.0f,
-                    isMoreThanHalf = true,
+                    isMoreThanHalf = false,
                     isPositiveArc = true,
                     dx1 = 6.0f,
                     dy1 = 0.0f,

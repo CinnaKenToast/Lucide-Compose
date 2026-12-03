@@ -20,66 +20,66 @@ val Lucide.MousePointer: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M12.59 12.59 19 19 M3.69 3.04 a.5 .5 0 0 0 -.65 .65 l6.5 16 a.5 .5 0 0 0 .94 -.07 l1.57 -6.08 a2 2 0 0 1 1.45 -1.48 l6.13 -1.58 a.5 .5 0 0 0 .06 -.94z
+            // M12.79 14.52 a3 3 0 0 1 1.73 -1.73 l4.98 -1.92 a1 1 0 0 0 -.13 -1.8 l-15 -6 a1 1 0 0 0 -1.3 1.3 l6 15 a1 1 0 0 0 1.86 -.01z m.68 -1.05 L21 21
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 12.59 12.59
-                moveTo(x = 12.59f, y = 12.59f)
-                // L 19 19
-                lineTo(x = 19.0f, y = 19.0f)
-                // M 3.69 3.04
-                moveTo(x = 3.69f, y = 3.04f)
-                // a 0.5 0.5 0 0 0 -0.65 0.65
+                // M 12.79 14.52
+                moveTo(x = 12.79f, y = 14.52f)
+                // a 3 3 0 0 1 1.73 -1.73
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -0.65f,
-                    dy1 = 0.65f,
-                )
-                // l 6.5 16
-                lineToRelative(dx = 6.5f, dy = 16.0f)
-                // a 0.5 0.5 0 0 0 0.94 -0.07
-                arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 0.94f,
-                    dy1 = -0.07f,
-                )
-                // l 1.57 -6.08
-                lineToRelative(dx = 1.57f, dy = -6.08f)
-                // a 2 2 0 0 1 1.45 -1.48
-                arcToRelative(
-                    a = 2.0f,
-                    b = 2.0f,
+                    a = 3.0f,
+                    b = 3.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = true,
-                    dx1 = 1.45f,
-                    dy1 = -1.48f,
+                    dx1 = 1.73f,
+                    dy1 = -1.73f,
                 )
-                // l 6.13 -1.58
-                lineToRelative(dx = 6.13f, dy = -1.58f)
-                // a 0.5 0.5 0 0 0 0.06 -0.94z
+                // l 4.98 -1.92
+                lineToRelative(dx = 4.98f, dy = -1.92f)
+                // a 1 1 0 0 0 -0.13 -1.8
                 arcToRelative(
-                    a = 0.5f,
-                    b = 0.5f,
+                    a = 1.0f,
+                    b = 1.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
-                    dx1 = 0.06f,
-                    dy1 = -0.94f,
+                    dx1 = -0.13f,
+                    dy1 = -1.8f,
+                )
+                // l -15 -6
+                lineToRelative(dx = -15.0f, dy = -6.0f)
+                // a 1 1 0 0 0 -1.3 1.3
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = -1.3f,
+                    dy1 = 1.3f,
+                )
+                // l 6 15
+                lineToRelative(dx = 6.0f, dy = 15.0f)
+                // a 1 1 0 0 0 1.86 -0.01z
+                arcToRelative(
+                    a = 1.0f,
+                    b = 1.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = 1.86f,
+                    dy1 = -0.01f,
                 )
                 close()
+                // m 0.68 -1.05
+                moveToRelative(dx = 0.68f, dy = -1.05f)
+                // L 21 21
+                lineTo(x = 21.0f, y = 21.0f)
             }
         }.build().also { _mousePointer = it }
     }
