@@ -61,7 +61,7 @@ Compose `ImageVector` values.
 
 The generated icon sources are updated from upstream Lucide releases by the
 repository's GitHub Actions workflow. They currently track upstream
-[Lucide 1.92.0](https://github.com/lucide-icons/lucide/releases/tag/1.92.0).
+[Lucide 1.94.0](https://github.com/lucide-icons/lucide/releases/tag/1.94.0).
 Avoid editing generated icon files by hand.
 
 ## Contributing
