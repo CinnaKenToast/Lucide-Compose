@@ -20,7 +20,7 @@ val Lucide.GitBranchPlus: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M6 3 v12 m12 -6 a3 3 0 1 0 0 -6 3 3 0 0 0 0 6 M6 21 a3 3 0 1 0 0 -6 3 3 0 0 0 0 6
+            // M6 3 v12
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -31,50 +31,72 @@ val Lucide.GitBranchPlus: ImageVector
                 moveTo(x = 6.0f, y = 3.0f)
                 // v 12
                 verticalLineToRelative(dy = 12.0f)
-                // m 12 -6
-                moveToRelative(dx = 12.0f, dy = -6.0f)
-                // a 3 3 0 1 0 0 -6
+            }
+            // <circle cx="18.0" cy="6.0" radius="3.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+                strokeLineWidth = 2.0f,
+            ) {
+                // M 18 6
+                moveTo(x = 18.0f, y = 6.0f)
+                // m -3 0
+                moveToRelative(dx = -3.0f, dy = 0.0f)
+                // a 3 3 0 1 1 6 0
                 arcToRelative(
                     a = 3.0f,
                     b = 3.0f,
                     theta = 0.0f,
                     isMoreThanHalf = true,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = -6.0f,
+                    isPositiveArc = true,
+                    dx1 = 6.0f,
+                    dy1 = 0.0f,
                 )
-                // a 3 3 0 0 0 0 6
-                arcToRelative(
-                    a = 3.0f,
-                    b = 3.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = 6.0f,
-                )
-                // M 6 21
-                moveTo(x = 6.0f, y = 21.0f)
-                // a 3 3 0 1 0 0 -6
+                // a 3 3 0 1 1 -6 0z
                 arcToRelative(
                     a = 3.0f,
                     b = 3.0f,
                     theta = 0.0f,
                     isMoreThanHalf = true,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = -6.0f,
+                    isPositiveArc = true,
+                    dx1 = -6.0f,
+                    dy1 = 0.0f,
                 )
-                // a 3 3 0 0 0 0 6
+                close()
+            }
+            // <circle cx="6.0" cy="18.0" radius="3.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+                strokeLineWidth = 2.0f,
+            ) {
+                // M 6 18
+                moveTo(x = 6.0f, y = 18.0f)
+                // m -3 0
+                moveToRelative(dx = -3.0f, dy = 0.0f)
+                // a 3 3 0 1 1 6 0
                 arcToRelative(
                     a = 3.0f,
                     b = 3.0f,
                     theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = 6.0f,
+                    isMoreThanHalf = true,
+                    isPositiveArc = true,
+                    dx1 = 6.0f,
+                    dy1 = 0.0f,
                 )
+                // a 3 3 0 1 1 -6 0z
+                arcToRelative(
+                    a = 3.0f,
+                    b = 3.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = true,
+                    isPositiveArc = true,
+                    dx1 = -6.0f,
+                    dy1 = 0.0f,
+                )
+                close()
             }
             // M15 6 a9 9 0 0 0 -9 9 m12 0 v6 m3 -3 h-6
             path(

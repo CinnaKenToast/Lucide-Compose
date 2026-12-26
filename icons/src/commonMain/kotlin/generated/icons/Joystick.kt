@@ -20,62 +20,70 @@ val Lucide.Joystick: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M21 17 a2 2 0 0 0 -2 -2 H5 a2 2 0 0 0 -2 2 v2 a2 2 0 0 0 2 2 h14 a2 2 0 0 0 2 -2z M6 15 v-2 m6 2 V9
+            // <rect width="18" height="6" rx="2.0" x="3.0" y="15.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 21 17
-                moveTo(x = 21.0f, y = 17.0f)
-                // a 2 2 0 0 0 -2 -2
+                // M 3 17
+                moveTo(x = 3.0f, y = 17.0f)
+                // a 2 2 0 0 1 2 -2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -2.0f,
+                    isPositiveArc = true,
+                    dx1 = 2.0f,
                     dy1 = -2.0f,
                 )
-                // H 5
-                horizontalLineTo(x = 5.0f)
-                // a 2 2 0 0 0 -2 2
+                // h 14
+                horizontalLineToRelative(dx = 14.0f)
+                // a 2 2 0 0 1 2 2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -2.0f,
+                    isPositiveArc = true,
+                    dx1 = 2.0f,
                     dy1 = 2.0f,
                 )
                 // v 2
                 verticalLineToRelative(dy = 2.0f)
-                // a 2 2 0 0 0 2 2
+                // a 2 2 0 0 1 -2 2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 2.0f,
+                    isPositiveArc = true,
+                    dx1 = -2.0f,
                     dy1 = 2.0f,
                 )
-                // h 14
-                horizontalLineToRelative(dx = 14.0f)
-                // a 2 2 0 0 0 2 -2z
+                // h -14
+                horizontalLineToRelative(dx = -14.0f)
+                // a 2 2 0 0 1 -2 -2z
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 2.0f,
+                    isPositiveArc = true,
+                    dx1 = -2.0f,
                     dy1 = -2.0f,
                 )
                 close()
+            }
+            // M6 15 v-2 m6 2 V9
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+                strokeLineWidth = 2.0f,
+            ) {
                 // M 6 15
                 moveTo(x = 6.0f, y = 15.0f)
                 // v -2

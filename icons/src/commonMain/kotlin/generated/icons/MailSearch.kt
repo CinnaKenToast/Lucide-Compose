@@ -68,7 +68,7 @@ val Lucide.MailSearch: ImageVector
                 // h 7.5
                 horizontalLineToRelative(dx = 7.5f)
             }
-            // m22 7 -8.97 5.7 a1.9 1.9 0 0 1 -2.06 0 L2 7 m16 14 a3 3 0 1 0 0 -6 3 3 0 0 0 0 6
+            // m22 7 -8.97 5.7 a1.9 1.9 0 0 1 -2.06 0 L2 7
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -91,28 +91,6 @@ val Lucide.MailSearch: ImageVector
                 )
                 // L 2 7
                 lineTo(x = 2.0f, y = 7.0f)
-                // m 16 14
-                moveToRelative(dx = 16.0f, dy = 14.0f)
-                // a 3 3 0 1 0 0 -6
-                arcToRelative(
-                    a = 3.0f,
-                    b = 3.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = true,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = -6.0f,
-                )
-                // a 3 3 0 0 0 0 6
-                arcToRelative(
-                    a = 3.0f,
-                    b = 3.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = 6.0f,
-                )
             }
             // <circle cx="18.0" cy="18.0" radius="3.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
             path(
