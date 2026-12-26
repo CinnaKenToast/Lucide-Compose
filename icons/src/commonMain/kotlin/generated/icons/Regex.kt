@@ -20,7 +20,7 @@ val Lucide.Regex: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M17 3 v10 m-4.33 -7.5 8.66 5 m-8.66 0 8.66 -5 M9 17 a2 2 0 0 0 -2 -2 H5 a2 2 0 0 0 -2 2 v2 a2 2 0 0 0 2 2 h2 a2 2 0 0 0 2 -2z
+            // M17 3 v10 m-4.33 -7.5 8.66 5 m-8.66 0 8.66 -5
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
@@ -39,52 +39,60 @@ val Lucide.Regex: ImageVector
                 moveToRelative(dx = -8.66f, dy = 0.0f)
                 // l 8.66 -5
                 lineToRelative(dx = 8.66f, dy = -5.0f)
-                // M 9 17
-                moveTo(x = 9.0f, y = 17.0f)
-                // a 2 2 0 0 0 -2 -2
+            }
+            // <rect width="6" height="6" rx="2.0" x="3.0" y="15.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+                strokeLineWidth = 2.0f,
+            ) {
+                // M 3 17
+                moveTo(x = 3.0f, y = 17.0f)
+                // a 2 2 0 0 1 2 -2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -2.0f,
+                    isPositiveArc = true,
+                    dx1 = 2.0f,
                     dy1 = -2.0f,
                 )
-                // H 5
-                horizontalLineTo(x = 5.0f)
-                // a 2 2 0 0 0 -2 2
+                // h 2
+                horizontalLineToRelative(dx = 2.0f)
+                // a 2 2 0 0 1 2 2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -2.0f,
+                    isPositiveArc = true,
+                    dx1 = 2.0f,
                     dy1 = 2.0f,
                 )
                 // v 2
                 verticalLineToRelative(dy = 2.0f)
-                // a 2 2 0 0 0 2 2
+                // a 2 2 0 0 1 -2 2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 2.0f,
+                    isPositiveArc = true,
+                    dx1 = -2.0f,
                     dy1 = 2.0f,
                 )
-                // h 2
-                horizontalLineToRelative(dx = 2.0f)
-                // a 2 2 0 0 0 2 -2z
+                // h -2
+                horizontalLineToRelative(dx = -2.0f)
+                // a 2 2 0 0 1 -2 -2z
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 2.0f,
+                    isPositiveArc = true,
+                    dx1 = -2.0f,
                     dy1 = -2.0f,
                 )
                 close()

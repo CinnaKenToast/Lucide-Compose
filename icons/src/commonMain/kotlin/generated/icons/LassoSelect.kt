@@ -90,37 +90,48 @@ val Lucide.LassoSelect: ImageVector
                     dy1 = 2.0f,
                 )
             }
-            // M5 18 a2 2 0 1 0 0 -4 2 2 0 0 0 0 4 m9.33 4 h-.09 A.4 .4 0 0 1 14 21.68 v-10 a.34 .34 0 0 1 .33 -.34 .3 .3 0 0 1 .21 .08 l7.34 6 a.33 .33 0 0 1 -.21 .59 h-4.49 l-2.57 3.85 A.4 .4 0 0 1 14.33 22
+            // <circle cx="5.0" cy="16.0" radius="2.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 5 18
-                moveTo(x = 5.0f, y = 18.0f)
-                // a 2 2 0 1 0 0 -4
+                // M 5 16
+                moveTo(x = 5.0f, y = 16.0f)
+                // m -2 0
+                moveToRelative(dx = -2.0f, dy = 0.0f)
+                // a 2 2 0 1 1 4 0
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = true,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = -4.0f,
+                    isPositiveArc = true,
+                    dx1 = 4.0f,
+                    dy1 = 0.0f,
                 )
-                // a 2 2 0 0 0 0 4
+                // a 2 2 0 1 1 -4 0z
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = 0.0f,
-                    dy1 = 4.0f,
+                    isMoreThanHalf = true,
+                    isPositiveArc = true,
+                    dx1 = -4.0f,
+                    dy1 = 0.0f,
                 )
-                // m 9.33 4
-                moveToRelative(dx = 9.33f, dy = 4.0f)
+                close()
+            }
+            // M14.33 22 h-.09 A.4 .4 0 0 1 14 21.68 v-10 a.34 .34 0 0 1 .33 -.34 .3 .3 0 0 1 .21 .08 l7.34 6 a.33 .33 0 0 1 -.21 .59 h-4.49 l-2.57 3.85 A.4 .4 0 0 1 14.33 22
+            path(
+                stroke = SolidColor(Color(0xFF000000)),
+                strokeLineCap = StrokeCap.Round,
+                strokeLineJoin = StrokeJoin.Round,
+                strokeLineWidth = 2.0f,
+            ) {
+                // M 14.33 22
+                moveTo(x = 14.33f, y = 22.0f)
                 // h -0.09
                 horizontalLineToRelative(dx = -0.09f)
                 // A 0.4 0.4 0 0 1 14 21.68
