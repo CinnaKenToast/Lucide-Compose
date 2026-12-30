@@ -20,87 +20,80 @@ val Lucide.UsersRound: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // M18 21 a8 8 0 0 0 -16 0
+            // M14 21 a6 6 0 0 0 -12 0 m20 -4 a6 6 0 0 0 -6 -6 4 4 0 1 0 -3.2 -6.4
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 18 21
-                moveTo(x = 18.0f, y = 21.0f)
-                // a 8 8 0 0 0 -16 0
+                // M 14 21
+                moveTo(x = 14.0f, y = 21.0f)
+                // a 6 6 0 0 0 -12 0
                 arcToRelative(
-                    a = 8.0f,
-                    b = 8.0f,
+                    a = 6.0f,
+                    b = 6.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
-                    dx1 = -16.0f,
+                    dx1 = -12.0f,
                     dy1 = 0.0f,
                 )
+                // m 20 -4
+                moveToRelative(dx = 20.0f, dy = -4.0f)
+                // a 6 6 0 0 0 -6 -6
+                arcToRelative(
+                    a = 6.0f,
+                    b = 6.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = false,
+                    dx1 = -6.0f,
+                    dy1 = -6.0f,
+                )
+                // a 4 4 0 1 0 -3.2 -6.4
+                arcToRelative(
+                    a = 4.0f,
+                    b = 4.0f,
+                    theta = 0.0f,
+                    isMoreThanHalf = true,
+                    isPositiveArc = false,
+                    dx1 = -3.2f,
+                    dy1 = -6.4f,
+                )
             }
-            // <circle cx="10.0" cy="8.0" radius="5.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
+            // <circle cx="8.0" cy="11.0" radius="4.0" fill="none" stroke="#FF000000" stroke-width="2" stroke-line-join="round" stroke-line-cap="round" />
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 10 8
-                moveTo(x = 10.0f, y = 8.0f)
-                // m -5 0
-                moveToRelative(dx = -5.0f, dy = 0.0f)
-                // a 5 5 0 1 1 10 0
+                // M 8 11
+                moveTo(x = 8.0f, y = 11.0f)
+                // m -4 0
+                moveToRelative(dx = -4.0f, dy = 0.0f)
+                // a 4 4 0 1 1 8 0
                 arcToRelative(
-                    a = 5.0f,
-                    b = 5.0f,
+                    a = 4.0f,
+                    b = 4.0f,
                     theta = 0.0f,
                     isMoreThanHalf = true,
                     isPositiveArc = true,
-                    dx1 = 10.0f,
+                    dx1 = 8.0f,
                     dy1 = 0.0f,
                 )
-                // a 5 5 0 1 1 -10 0z
+                // a 4 4 0 1 1 -8 0z
                 arcToRelative(
-                    a = 5.0f,
-                    b = 5.0f,
+                    a = 4.0f,
+                    b = 4.0f,
                     theta = 0.0f,
                     isMoreThanHalf = true,
                     isPositiveArc = true,
-                    dx1 = -10.0f,
+                    dx1 = -8.0f,
                     dy1 = 0.0f,
                 )
                 close()
-            }
-            // M22 20 c0 -3.37 -2 -6.5 -4 -8 a5 5 0 0 0 -.45 -8.3
-            path(
-                stroke = SolidColor(Color(0xFF000000)),
-                strokeLineCap = StrokeCap.Round,
-                strokeLineJoin = StrokeJoin.Round,
-                strokeLineWidth = 2.0f,
-            ) {
-                // M 22 20
-                moveTo(x = 22.0f, y = 20.0f)
-                // c 0 -3.37 -2 -6.5 -4 -8
-                curveToRelative(
-                    dx1 = 0.0f,
-                    dy1 = -3.37f,
-                    dx2 = -2.0f,
-                    dy2 = -6.5f,
-                    dx3 = -4.0f,
-                    dy3 = -8.0f,
-                )
-                // a 5 5 0 0 0 -0.45 -8.3
-                arcToRelative(
-                    a = 5.0f,
-                    b = 5.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    dx1 = -0.45f,
-                    dy1 = -8.3f,
-                )
             }
         }.build().also { _usersRound = it }
     }
