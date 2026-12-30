@@ -20,71 +20,64 @@ val Lucide.Superscript: ImageVector
             viewportWidth = 24.0f,
             viewportHeight = 24.0f,
         ).apply {
-            // m4 19 8 -8 m0 8 -8 -8 m16 1 h-4 c0 -1.5 .44 -2 1.5 -2.5 S20 8.33 20 7 a2 2 0 0 0 -.48 -1.29 2.1 2.1 0 0 0 -2.62 -.43 A2 2 0 0 0 16 6.34
+            // M13 17 3 7 m18 3 h-3.5 A.5 .5 0 0 1 17 9.5 c0 -2.68 4 -2.93 4 -5.5 a2 2 0 0 0 -2 -2 2.5 2.5 0 0 0 -2 1 M3 17 13 7
             path(
                 stroke = SolidColor(Color(0xFF000000)),
                 strokeLineCap = StrokeCap.Round,
                 strokeLineJoin = StrokeJoin.Round,
                 strokeLineWidth = 2.0f,
             ) {
-                // M 4 19
-                moveTo(x = 4.0f, y = 19.0f)
-                // l 8 -8
-                lineToRelative(dx = 8.0f, dy = -8.0f)
-                // m 0 8
-                moveToRelative(dx = 0.0f, dy = 8.0f)
-                // l -8 -8
-                lineToRelative(dx = -8.0f, dy = -8.0f)
-                // m 16 1
-                moveToRelative(dx = 16.0f, dy = 1.0f)
-                // h -4
-                horizontalLineToRelative(dx = -4.0f)
-                // c 0 -1.5 0.44 -2 1.5 -2.5
+                // M 13 17
+                moveTo(x = 13.0f, y = 17.0f)
+                // L 3 7
+                lineTo(x = 3.0f, y = 7.0f)
+                // m 18 3
+                moveToRelative(dx = 18.0f, dy = 3.0f)
+                // h -3.5
+                horizontalLineToRelative(dx = -3.5f)
+                // A 0.5 0.5 0 0 1 17 9.5
+                arcTo(
+                    horizontalEllipseRadius = 0.5f,
+                    verticalEllipseRadius = 0.5f,
+                    theta = 0.0f,
+                    isMoreThanHalf = false,
+                    isPositiveArc = true,
+                    x1 = 17.0f,
+                    y1 = 9.5f,
+                )
+                // c 0 -2.68 4 -2.93 4 -5.5
                 curveToRelative(
                     dx1 = 0.0f,
-                    dy1 = -1.5f,
-                    dx2 = 0.44f,
-                    dy2 = -2.0f,
-                    dx3 = 1.5f,
-                    dy3 = -2.5f,
+                    dy1 = -2.68f,
+                    dx2 = 4.0f,
+                    dy2 = -2.93f,
+                    dx3 = 4.0f,
+                    dy3 = -5.5f,
                 )
-                // S 20 8.33 20 7
-                reflectiveCurveTo(
-                    x1 = 20.0f,
-                    y1 = 8.33f,
-                    x2 = 20.0f,
-                    y2 = 7.0f,
-                )
-                // a 2 2 0 0 0 -0.48 -1.29
+                // a 2 2 0 0 0 -2 -2
                 arcToRelative(
                     a = 2.0f,
                     b = 2.0f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
-                    dx1 = -0.48f,
-                    dy1 = -1.29f,
+                    dx1 = -2.0f,
+                    dy1 = -2.0f,
                 )
-                // a 2.1 2.1 0 0 0 -2.62 -0.43
+                // a 2.5 2.5 0 0 0 -2 1
                 arcToRelative(
-                    a = 2.1f,
-                    b = 2.1f,
+                    a = 2.5f,
+                    b = 2.5f,
                     theta = 0.0f,
                     isMoreThanHalf = false,
                     isPositiveArc = false,
-                    dx1 = -2.62f,
-                    dy1 = -0.43f,
+                    dx1 = -2.0f,
+                    dy1 = 1.0f,
                 )
-                // A 2 2 0 0 0 16 6.34
-                arcTo(
-                    horizontalEllipseRadius = 2.0f,
-                    verticalEllipseRadius = 2.0f,
-                    theta = 0.0f,
-                    isMoreThanHalf = false,
-                    isPositiveArc = false,
-                    x1 = 16.0f,
-                    y1 = 6.34f,
-                )
+                // M 3 17
+                moveTo(x = 3.0f, y = 17.0f)
+                // L 13 7
+                lineTo(x = 13.0f, y = 7.0f)
             }
         }.build().also { _superscript = it }
     }
